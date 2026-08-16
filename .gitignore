@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+env/
+*.egg-info/
+
+# User-uploaded documents at runtime (not source-controlled)
+uploads/*
+!uploads/.gitkeep
